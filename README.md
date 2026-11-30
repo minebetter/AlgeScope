@@ -210,3 +210,8 @@ python -m unittest discover -s tests -v
 
 Generated datasets, weights, checkpoints, trajectories, credentials and platform
 configuration are not included. All AlgeScope-maintained documentation is in English.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Third-party components
+remain subject to their original licenses.
